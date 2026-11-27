@@ -1,0 +1,13 @@
+[package]
+name = "bulkcat"
+version = "0.1.0"
+edition = "2024"
+description = "Print matching text files with filename headers and configurable directory depth."
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+thiserror = "2"
+content_inspector = "0.2"
+globset = "0.4"
