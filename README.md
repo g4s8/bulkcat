@@ -5,6 +5,23 @@ Files detected as binary are marked with `(binary)` and their contents are skipp
 
 ## Install
 
+### Void Linux
+
+Add the [XBPS repository](https://void.g4s8.wtf/index.html) by adding this line to
+`/etc/xbps.d/10-g4s8.conf`:
+
+```conf
+repository=https://void.g4s8.wtf/repo2
+```
+
+Then run as root to install `bulkcat`:
+
+```sh
+sudo xbps-install -S bulkcat
+```
+
+### From source
+
 With stable Rust installed, run from the repository root:
 
 ```sh
